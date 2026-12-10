@@ -1,7 +1,7 @@
 # Oya Factory
 
 Signed builds of [Oya Factory](https://github.com/oya-browser/keel), the agentic development environment.
-The current version is **0.4.128**.
+The current version is **0.4.129**.
 
 - **macOS** (Apple silicon and Intel, macOS 13+): [Download OyaFactory.dmg](https://github.com/oya-browser/keel-releases/releases/latest/download/OyaFactory.dmg)
 - **Windows** (64-bit): [Download OyaFactory-setup.exe](https://github.com/oya-browser/keel-releases/releases/latest/download/OyaFactory-setup.exe)
